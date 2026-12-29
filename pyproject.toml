@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobshop-profit"
+version = "1.0.0"
+description = "Job-shop scheduling for profit: propagated set partitioning (PSP) with digital and quantum solvers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["numpy", "numba", "highspy", "ortools", "openpyxl"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+qubo = ["dimod", "dwave-samplers"]
+dwave = ["dwave-ocean-sdk"]
+cplex = ["docplex", "cplex"]
+test = ["pytest", "dimod", "dwave-samplers"]
+
+[project.scripts]
+jobshop-profit = "jobshop_profit.cli:main"
+
+[tool.setuptools]
+packages = ["jobshop_profit"]
+package-data = { jobshop_profit = ["data/*"] }

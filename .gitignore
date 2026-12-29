@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# compiled C code (build it with: make -C paper_code/c_modules)
+*.o
+*.obj
+*.so
+*.dll
+*.a
+*.lib
+*.exp
+*.pkl
+.Rhistory

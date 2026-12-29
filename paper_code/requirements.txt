@@ -1,0 +1,13 @@
+numpy
+pandas
+openpyxl
+scipy
+matplotlib
+seaborn
+joblib
+pyomo
+docplex
+cplex
+dimod
+dwave-ocean-sdk
+dwavebinarycsp
